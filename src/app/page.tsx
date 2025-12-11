@@ -264,7 +264,7 @@ export default function Home() {
           <section id="about" className="section px-4 sm:px-6 py-6 sm:py-9" aria-labelledby="about-title">
             <h2 id="about-title" className="text-2xl m-0 mb-3.5 tracking-wide">About</h2>
             <div className="card col-span-1 col-start-1 col-end-[-1] bg-paper border border-white/6 rounded-custom p-4 shadow-custom">
-              <p className="m-0">Hey there! I'm Caleb — a CS senior at UC Irvine (graduating Dec 2025). I love bringing ideas to life with 1's and 0's, but even more than that, I love building things that bring people together. Whether it’s coding, hosting my podcast, or serving in my campus fellowship, I’m always chasing ways to connect people and create something meaningful. Beyond that, you can probably find me playing Spikeball or jamming out with my friends. I’m excited for what’s ahead, and I’d love to meet others with a similar heart for creativity, community, and powerful storytelling.</p>
+              <p className="m-0">Hey there! I'm Caleb — a fullstack software engineer from Orange County, California. I love bringing ideas to life with 1's and 0's, but even more than that, I love building things that bring people together. Whether it’s coding, hosting my podcast, or serving in my campus fellowship, I’m always chasing ways to connect people and create something meaningful. Beyond that, you can probably find me playing Spikeball or jamming out with my friends. I’m excited for what’s ahead, and I’d love to meet others with a similar heart for creativity, community, and powerful storytelling.</p>
             </div>
           </section>
 
@@ -273,7 +273,7 @@ export default function Home() {
             <h2 id="contact-title" className="text-2xl m-0 mb-3.5 tracking-wide">Contact</h2>
             <div className="card flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 bg-paper border border-white/6 rounded-custom p-4 shadow-custom">
               <div>
-                <p className="m-0">I'm open to full-time positions starting spring 2026! You can reach me via email or LinkedIn.</p>
+                <p className="m-0">You can reach me via email or LinkedIn. I would love to chat with you!</p>
               </div>
               <a className="btn btn-primary inline-flex items-center justify-center gap-2.5 px-4 py-3 rounded-[14px] border border-white/8 bg-[#171c1b] text-ink font-semibold shadow-[0_6px_20px_rgba(0,0,0,0.25)] transition-all duration-150 hover:-translate-y-0.5 hover:border-white/18 hover:shadow-[0_10px_28px_rgba(0,0,0,0.32)]" href="mailto:kb@jaymoo.com">
                 Let's talk!
