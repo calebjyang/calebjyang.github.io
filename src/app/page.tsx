@@ -12,7 +12,7 @@ export default function Home() {
   const [terminalInput, setTerminalInput] = useState('')
   const [terminalHistory, setTerminalHistory] = useState([
     '$ npm run caleb',
-    '> next build — ready on http://calebyang.dev',
+    '> next build — ready on https://calebyang.dev',
     '> compiled successfully!',
     '> Hello! Welcome to my portfolio. Type "help" for available commands.'
   ])
