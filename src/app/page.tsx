@@ -227,7 +227,7 @@ export default function Home() {
               </a>
 
               {/* Project 3 */}
-              <a href="https://double-a-discourse.vercel.app/" target="_blank" rel="noopener noreferrer" className="block">
+              <a href="https://github.com/calebjyang/double-a-discourse" target="_blank" rel="noopener noreferrer" className="block">
                 <article className="card bg-paper border border-white/6 rounded-custom p-3 sm:p-4 shadow-custom transition-all duration-150 hover:-translate-y-0.5 hover:border-white/12">
                   <div className="thumb block aspect-video rounded-xl overflow-hidden object-cover border border-white/6 mb-3">
                     <img src="/images/double-a-discourse-screenshot.png" alt="Double-A-Discourse podcast hosting site interface" className="w-full h-full object-cover" />
