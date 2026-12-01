@@ -246,13 +246,13 @@ export default function Home() {
               <a href="https://github.com/calebjyang/texas-hold-your-horses" target="_blank" rel="noopener noreferrer" className="block">
                 <article className="card bg-paper border border-white/6 rounded-custom p-3 sm:p-4 shadow-custom transition-all duration-150 hover:-translate-y-0.5 hover:border-white/12">
                   <div className="thumb block aspect-video rounded-xl overflow-hidden object-cover border border-white/6 mb-3">
-                    <img src="/images/texas-hold-screenshot.png" alt="Texas Hold-Your-Horses multiplayer card game interface" className="w-full h-full object-cover" />
+                    <img src="/images/texas-hold-screenshot.png" alt="Texas Hold Your Horses card game prototype interface" className="w-full h-full object-cover" />
                   </div>
                   <h3 className="m-0 mb-1.5">Texas Hold Your Horses</h3>
-                  <p className="m-0 text-muted">Multiplayer web‑based card game with horse‑race‑themed betting rounds and real‑time play.</p>
+                  <p className="m-0 text-muted">A browser-based card game prototype that combines Texas Hold ’Em with horse-racing rounds and a mystery Dark Horse hand.</p>
                   <div className="chips flex gap-2 flex-wrap mt-2.5">
-                    <span className="chip inline-flex items-center gap-2 font-mono text-xs text-muted bg-[#0f1312] px-2.5 py-1.5 rounded-full border border-white/6">WebSockets</span>
-                    <span className="chip inline-flex items-center gap-2 font-mono text-xs text-muted bg-[#0f1312] px-2.5 py-1.5 rounded-full border border-white/6">Node</span>
+                    <span className="chip inline-flex items-center gap-2 font-mono text-xs text-muted bg-[#0f1312] px-2.5 py-1.5 rounded-full border border-white/6">React</span>
+                    <span className="chip inline-flex items-center gap-2 font-mono text-xs text-muted bg-[#0f1312] px-2.5 py-1.5 rounded-full border border-white/6">TypeScript</span>
                     <span className="chip inline-flex items-center gap-2 font-mono text-xs text-muted bg-[#0f1312] px-2.5 py-1.5 rounded-full border border-white/6">Game Design</span>
                   </div>
                 </article>
